@@ -248,6 +248,7 @@
         </activity-alias>
 
         <!-- Status bar settings (System category) -->
+        <!--
         <activity-alias
             android:name=".statusbar.StatusBarSettings"
             android:exported="true"
@@ -278,6 +279,7 @@
                 android:name="com.android.settings.summary"
                 android:resource="@string/summary_empty" />
         </activity-alias>
+        -->
 
         <!-- Touchscreen gesture settings (Gestures category) -->
         <activity-alias
